@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech-to-Text ve Text-to-Speech Uygulaması</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body><main>
+<header><h1>Speech-to-Text ve Text-to-Speech Uygulaması</h1><p>Mikrofonla konuşmayı metne çevirir ve yazılan metni seslendirir.</p></header>
+<section>
+<div class="row">
+<label for="language">Dil</label><select id="language"><option value="tr-TR">Türkçe</option><option value="en-US">İngilizce</option></select>
+</div>
+<label for="text">Metin</label>
+<textarea id="text" rows="6" maxlength="4000" placeholder="Konuşun veya metninizi yazın."></textarea>
+<div class="row"><button id="listen">Dinle</button><button id="stopListen" disabled>Dinlemeyi durdur</button><button id="speak">Seslendir</button><button id="stopSpeech">Sesi durdur</button></div>
+<output id="status" aria-live="polite">Hazır.</output>
+</section>
+
+</main></body></html>
