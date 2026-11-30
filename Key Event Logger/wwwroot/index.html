@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Key Event Logger</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body><main>
+<header><h1>Key Event Logger</h1><p>Uygulamanın odaklanmış test alanındaki tuş olaylarının zamanını, türünü ve fiziksel tuş kodunu gösterir.</p></header>
+<section>
+<div class="row"><button id="record">Kaydı başlat</button><button id="clear">Temizle</button></div>
+<label for="pad">Tuş test alanı</label>
+<button type="button" id="pad">Bu alan odaktayken tuşlara basın</button>
+<output id="status">Kayıt duraklatıldı.</output>
+</section>
+<section><table><thead><tr><th>Zaman</th><th>Olay</th><th>Tuş kodu</th><th>Tekrar</th></tr></thead><tbody id="events"></tbody></table></section>
+
+</main></body></html>
