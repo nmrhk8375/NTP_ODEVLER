@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenCV ile Yüz Tanıma</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body><main>
+<header><h1>OpenCV ile Yüz Tanıma</h1><p>Kayıt fotoğraflarındaki yüzleri OpenCV ile algılar ve sorgu fotoğrafını kayıtlı kişilerle karşılaştırır.</p></header>
+<section>
+<h2>Fotoğraf seçin</h2>
+<label>Tek yüz içeren JPEG veya PNG <input id="photo" type="file" accept="image/jpeg,image/png"></label>
+<img id="preview" width="190" alt="Seçilen fotoğraf" hidden>
+<output id="status" aria-live="polite">Hazır.</output>
+</section>
+<section>
+<form id="enroll" class="row">
+<label>Kişi adı <input id="name" maxlength="40" required></label>
+<button>Örnek kaydet</button>
+</form>
+<p><button id="predict" type="button">Kayıtlarla karşılaştır</button></p>
+</section>
+
+</main></body></html>
