@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat Uygulaması</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body><main>
+<header><h1>Chat Uygulaması</h1><p>Aynı sunucuya bağlı kullanıcıların gerçek zamanlı mesajlaşmasını sağlar.</p></header>
+<section>
+<form id="join" class="row">
+<label>Kullanıcı adı <input id="nickname" maxlength="24" required></label>
+<button>Katıl</button>
+</form>
+<output id="status" aria-live="polite">Odaya katılmak için bir ad girin.</output>
+</section>
+<section id="room" hidden>
+<h2>Genel oda</h2>
+<ol id="messages" aria-live="polite"></ol>
+<form id="compose" class="row">
+<label>Mesaj <input id="message" maxlength="400" required></label>
+<button>Gönder</button>
+</form>
+</section>
+
+</main></body></html>
